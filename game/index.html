@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Great Thanksgiving Escape — a turkey escape game</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #2c1c0e; }
+  #game { position: fixed; inset: 0; margin: auto; display: block; touch-action: none; background: #5d7a35; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Great Thanksgiving Escape: sneak the turkey from the coop to the forest gate, hiding behind hay bales from the farmer, dodging the oven and the carving knife"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
